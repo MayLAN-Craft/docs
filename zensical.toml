@@ -49,17 +49,15 @@ nav = [
   { "Частые вопросы" = "faq.md" },
   { "Правила" = "rules.md" },
   { "Механики сервера" = [
+    "features/chat.md",
+    "features/daystreaks.md",
     "features/advancements.md",
     "features/core-protect.md",
+    "features/mdp.md",
     "features/simple-voice-chat.md",
-    "features/clans.md",
-    "features/map.md",
-    "features/poses.md",
-    "features/skins.md",
     "features/custom-discs.md",
-    "features/stats.md",
-    "features/top.md",
-    "features/who.md",
+    "features/map.md",
+    "features/skins.md",
   ]}
 ]
 
